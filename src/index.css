@@ -1,13 +1,202 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* styles/globals.css */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Custom animations and styles */
+.mobile-menu {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.search-popup {
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.sticky-header {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dropdown animations */
+.group:hover .group-hover\:block {
+  display: block;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for mobile menu */
+.menu-box::-webkit-scrollbar {
+  width: 4px;
+}
+
+.menu-box::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.menu-box::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 2px;
+}
+
+.menu-box::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Focus styles for accessibility */
+button:focus,
+a:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Loading state for images */
+img {
+  transition: opacity 0.3s ease-in-out;
+}
+
+img[src=""], img:not([src]) {
+  opacity: 0;
+}
+
+/* styles/globals.css */
+/* Hero Section Specific Styles */
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+}
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-layer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.6) 0%,
+    rgba(0, 0, 0, 0.4) 50%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.banner-shape {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.banner-shape img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.anim-icons {
+  position: absolute;
+  top: -5rem;
+  left: -2.5rem;
+  width: calc(100% + 5rem);
+  height: calc(100% + 5rem);
+  pointer-events: none;
+}
+
+.shape-image-1,
+.shape-image-2 {
+  position: absolute;
+  animation-duration: 4s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.shape-image-2 {
+  animation-delay: 1s;
+}
+
+.banner-know-box {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.banner-know-box:hover {
+  background: rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Wow.js animation classes */
+.wow {
+  visibility: hidden;
+}
+
+.animate-fade-in-up {
+  visibility: visible;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 80vh;
+  }
+  
+  .banner-content {
+    text-align: center;
+  }
+  
+  .anim-icons {
+    display: none; /* Hide on mobile for better performance */
+  }
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Button hover effects */
+.btn-style-two {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-style-two::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.btn-style-two:hover::before {
+  left: 100%;
+}
+
+/* Loading state for background image */
+.bg-layer {
+  transition: opacity 0.3s ease;
+}
+
+.bg-layer.loading {
+  opacity: 0;
 }
