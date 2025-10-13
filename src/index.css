@@ -94,9 +94,7 @@ img[src=""], img:not([src]) {
 .banner-shape {
   position: absolute;
   bottom: 0;
-  left: 0;
-  width: 100%;
-  z-index: 10;
+
 }
 
 .banner-shape img {
@@ -199,4 +197,783 @@ html {
 
 .bg-layer.loading {
   opacity: 0;
+}
+/* animations.css */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bounce-x {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+}
+
+@keyframes bounce-y {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(20px);
+  }
+}
+
+@keyframes img-custom-anim-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.wow {
+  visibility: hidden;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+.bounce-x {
+  animation: bounce-x 3s ease-in-out infinite;
+}
+
+.bounce-y {
+  animation: bounce-y 3s ease-in-out infinite;
+}
+
+.img-custom-anim-left {
+  animation-name: img-custom-anim-left;
+}
+
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+/* Section spacing */
+.section-padding {
+  padding: 100px 0;
+}
+
+.have-margin {
+  margin: 50px 0;
+}
+
+.fix {
+  position: relative;
+}
+
+/* Light text colors for dark background */
+.light {
+  color: #ffffff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+  
+  .have-margin {
+    margin: 30px 0;
+  }
+}
+/* animations.css */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.wow {
+  visibility: hidden;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+/* Section spacing */
+.section-padding {
+  padding: 80px 0;
+}
+
+.fix {
+  position: relative;
+}
+
+.gray-bg {
+  background-color: #f8f9fa;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+}
+
+/* Delay classes for wow.js */
+[data-wow-delay=".2s"] {
+  animation-delay: 0.2s;
+}
+
+[data-wow-delay=".3s"] {
+  animation-delay: 0.3s;
+}
+
+[data-wow-delay=".4s"] {
+  animation-delay: 0.4s;
+}
+
+[data-wow-delay=".5s"] {
+  animation-delay: 0.5s;
+}
+
+[data-wow-delay=".6s"] {
+  animation-delay: 0.6s;
+}
+
+[data-wow-delay=".7s"] {
+  animation-delay: 0.7s;
+}
+
+[data-wow-delay=".8s"] {
+  animation-delay: 0.8s;
+}
+
+/* animations.css */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes playbtnanim {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+.wow {
+  visibility: hidden;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+.playbtnanim {
+  animation: playbtnanim 2s infinite;
+}
+
+/* Section spacing */
+.pt-120 {
+  padding-top: 120px;
+}
+
+.pb-120 {
+  padding-bottom: 120px;
+}
+
+/* Sticky styles */
+.sticky-style {
+   position: -webkit-sticky; /* for Safari */
+  position: sticky;
+  top: 100px;
+}
+
+/* Video button hover effects */
+.video-btn {
+  transition: all 0.3s ease;
+}
+
+.video-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Testimonial card hover effects */
+.testimonial-block-five {
+  transition: all 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pt-120 {
+    padding-top: 60px;
+  }
+  
+  .pb-120 {
+    padding-bottom: 60px;
+  }
+  
+  .sticky-style {
+    position: relative;
+    top: 0;
+  }
+}
+
+/* Delay classes for wow.js */
+[data-wow-delay=".2s"] {
+  animation-delay: 0.2s;
+}
+
+[data-wow-delay=".4s"] {
+  animation-delay: 0.4s;
+}
+
+[data-wow-delay=".6s"] {
+  animation-delay: 0.6s;
+}
+/* animations.css */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bounceIn {
+  from, 20%, 40%, 60%, 80%, to {
+    animation-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1.000);
+  }
+
+  0% {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+
+  20% {
+    transform: scale3d(1.1, 1.1, 1.1);
+  }
+
+  40% {
+    transform: scale3d(0.9, 0.9, 0.9);
+  }
+
+  60% {
+    opacity: 1;
+    transform: scale3d(1.03, 1.03, 1.03);
+  }
+
+  80% {
+    transform: scale3d(0.97, 0.97, 0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+.wow {
+  visibility: hidden;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+.bounceIn {
+  animation-name: bounceIn;
+}
+
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+/* Section spacing */
+.section-padding {
+  padding: 80px 0;
+}
+
+.fix {
+  position: relative;
+}
+
+/* Light text colors for dark background */
+.light {
+  color: #ffffff;
+}
+
+/* Form input focus effects */
+.input input:focus,
+.textarea textarea:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(198, 217, 54, 0.15);
+}
+
+/* Button hover effects */
+.theme-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.theme-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(198, 217, 54, 0.3);
+}
+
+/* Map location animation */
+.location img {
+  filter: drop-shadow(0 0 10px rgba(198, 217, 54, 0.5));
+}
+
+/* Background shape animation */
+.contact-two_shape {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .contact-two__map {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    margin-top: 40px;
+  }
+  
+  .contact-two-left {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+  
+  .contact-two__map {
+    height: 300px;
+  }
+}
+
+/* Delay classes for wow.js */
+[data-wow-delay=".2s"] {
+  animation-delay: 0.2s;
+}
+
+/* Splitting text animation (if using splitting.js) */
+[data-splitting] {
+  /* Add your splitting.js styles here */
+}
+/* Add this to your global CSS file */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes floatBob {
+  0% {
+    transform: translateY(-20px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes imgCustomAnimRight {
+  0% {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.wow {
+  visibility: hidden;
+}
+
+.wow.fadeInUp {
+  animation-name: fadeInUp;
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  visibility: visible;
+}
+
+.float-bob-y {
+  animation: floatBob 5s ease-in-out infinite;
+}
+
+.img-custom-anim-right {
+  animation: imgCustomAnimRight 1s ease-out;
+  animation-fill-mode: both;
+}
+
+/* Delay utilities */
+[data-wow-delay=".2s"] {
+  animation-delay: 0.2s;
+}
+
+[data-wow-delay=".3s"] {
+  animation-delay: 0.3s;
+}
+
+/* Section padding utility */
+.section-padding {
+  padding: 100px 0;
+}
+
+/* Fix utility */
+.fix {
+  position: relative;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .contact-image-1 {
+    position: relative !important;
+    width: 100% !important;
+    height: 400px !important;
+    transform: none !important;
+    margin-top: 50px;
+  }
+  
+  .contact-info-box {
+    position: relative !important;
+    left: auto !important;
+    bottom: auto !important;
+    margin-top: 20px;
+  }
+}
+
+/* Add this to your global CSS file or Tailwind components */
+
+/* Background and layout */
+.footer-bg {
+  background-color: #052221; /* Dark background */
+  position: relative;
+}
+
+/* Circle shapes */
+.circle-shape, .circle-shape-2 {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  pointer-events: none;
+}
+
+.circle-shape-2 {
+  bottom: -100px;
+  right: -100px;
+}
+
+/* Animation classes */
+.wow {
+  visibility: hidden;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Form styling */
+.form-clt input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Hover effects */
+.user-links a:hover,
+.contact-list a:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+  transition: all 0.3s ease;
+}
+
+/* Social icons hover */
+.social-icon a:hover {
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
+
+/* Ensure proper spacing and responsive behavior */
+@media (max-width: 768px) {
+  .footer-newsletter-wrapper {
+    text-align: center;
+  }
+  
+  .footer-widget-items {
+    margin-bottom: 2rem;
+  }
+}
+
+/* Add this to your global CSS file */
+
+/* Animation classes */
+.wow {
+  visibility: hidden;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Rotate and Scale Animation */
+.animation__rotateAndScale {
+  animation: rotateAndScale 20s linear infinite;
+}
+
+@keyframes rotateAndScale {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.1);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+/* Section Padding */
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* Triangle shapes for sub-title */
+.triangle {
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+/* Hover effects for pricing cards */
+.pricing-box-items {
+  transition: all 0.3s ease;
+}
+
+.pricing-box-items:hover {
+  transform: translateY(-5px);
+}
+
+.pricing-box-items.active:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+/* Button hover effects */
+.theme-btn {
+  transition: all 0.3s ease;
+}
+
+.theme-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pricing-box-items.active {
+    transform: scale(1);
+  }
+  
+  .nav {
+    width: 100%;
+  }
+  
+  .nav-item {
+    flex: 1;
+    text-align: center;
+  }
+}
+h2 {
+  font-size: var(--h2-font-size);
+  font-weight: var(--h2-font-weight);
+  line-height: var(--line-height-heading);
+}
+
+/* animations.css */
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out both;
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, transform, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Custom scrollbar for accordion content */
+.acc-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.acc-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.acc-content::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+
+.acc-content::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+/* Add to your global CSS file */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bounceInUp {
+  from, 60%, 75%, 90%, to {
+    animation-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1.000);
+  }
+  from {
+    opacity: 0;
+    transform: translate3d(0, 3000px, 0);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -20px, 0);
+  }
+  75% {
+    transform: translate3d(0, 10px, 0);
+  }
+  90% {
+    transform: translate3d(0, -5px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes swayY {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+.wow {
+  visibility: hidden;
+}
+
+.wow.animated {
+  visibility: visible;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+.bounceInUp {
+  animation-name: bounceInUp;
+}
+
+.sway_Y__animation {
+  animation: swayY 3s ease-in-out infinite;
+}
+
+.wow {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
 }

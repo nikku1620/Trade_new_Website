@@ -1085,7 +1085,7 @@ Scroll To Top style
   height: 50px;
   line-height: 50px;
   position: absolute;
-  left: 5px;
+
   top: 5px;
   -webkit-transition: all 900ms ease;
   transition: all 900ms ease;
@@ -4805,7 +4805,6 @@ Section Title
 }
 .hero-7 .banner-shape {
   position: absolute;
-  left: 70px;
   bottom: 70px;
   border-radius: 10px;
   overflow: hidden;
@@ -7224,7 +7223,7 @@ Section Title
           box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.1019607843);
   position: absolute;
   bottom: -120px;
-  left: 0;
+ 
 }
 .image-column-3 .inner-column .image2 img {
   width: 100%;
@@ -7439,10 +7438,9 @@ Section Title
   font-size: 50px;
   line-height: 72px;
   position: absolute;
-  left: 4px;
   top: 4px;
-  -webkit-transition: all 300ms ease;
-  transition: all 300ms ease;
+  -webkit-transition: all 100ms ease;
+  transition: all 100ms ease;
   width: 62px;
 }
 
@@ -13219,7 +13217,6 @@ Section Title
   color: #000000;
   position: absolute;
   top: 24px;
-  left: -40px;
   -webkit-transform: rotate(-40.012deg);
           transform: rotate(-40.012deg);
   width: 185px;
@@ -16426,7 +16423,6 @@ Section Title
   height: 62px;
   line-height: 72px;
   position: absolute;
-  left: 4px;
   top: 4px;
   -webkit-transition: all 300ms ease;
   transition: all 300ms ease;
@@ -19152,7 +19148,6 @@ Page Title
       -ms-flex-pack: center;
           justify-content: center;
   position: absolute;
-  left: 20px;
   text-align: center;
   top: 50%;
   -webkit-transform: translateY(-50%);
@@ -21063,7 +21058,6 @@ Sidebar
   line-height: 58px;
   outline: none;
   position: absolute;
-  left: 15px;
   text-align: center;
   top: 14px;
   -webkit-transition: all 0.4s ease-in-out;
@@ -21385,7 +21379,6 @@ Sidebar
   border-radius: 50%;
   position: absolute;
   top: -20%;
-  left: -10%;
   z-index: -1;
 }
 @media (max-width: 1199.98px) {
