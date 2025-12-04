@@ -1,14 +1,13 @@
 import react from "react";
-import Footer from "./Footer";
-import ServicesDetails from "./ServicesDetails";
-import AboutSection from "./AboutSection ";
+import OptionsTradingGuide from "./OptionsTradingGuide";
+import OptionsFoundation from "./OptionsFoundation";
 
 function Options (){
     return(
 <div>
 {/* <Header/> */}
-<AboutSection/>
-<ServicesDetails/>
+<OptionsFoundation/>
+<OptionsTradingGuide/>
 </div>
     )
 }

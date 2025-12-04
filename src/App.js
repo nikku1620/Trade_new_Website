@@ -7,7 +7,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Header from './Components/Home/Header';
 import ContactUs from './Components/ContactUs/ContactUs';
 import Footer from './Components/Home/Footer';
-import IntraDay from './Components/IntraDay/IntraDay';
+import AITrading from './Components/AI Trading/AITrading';
 
 function App() {
   return (
@@ -17,7 +17,7 @@ function App() {
         <Route path="/home" element={<Home />} />
         <Route path="/options" element={<Options />} />
         
-           <Route path="/IntraDay" element={<IntraDay />} />
+           <Route path="/AITrading" element={<AITrading />} />
            <Route path="/contactus" element={<ContactUs />} />
         
        </Routes>

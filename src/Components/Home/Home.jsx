@@ -11,12 +11,18 @@ import ContactArea from "./ContactArea";
 import PricingSection from "./PricingSection";
 import Footer from "./Footer";
 import Hero from "./Hero";
+import GeopoliticalEffectsDashboard from "../GeoPoliticalEffect/GeopoliticalEffectsDashboard";
+import GeopoliticalEffectsAccordion from "../GeoPoliticalEffect/GeopoliticalEffectsAccordion";
+import GeopoliticalEffectsGrid from "../GeoPoliticalEffect/GeopoliticalEffectsGrid";
 
 function Home() {
   return (
-   <div className="font-sans bg-white text-gray-900">
+    <div className="font-sans bg-white text-gray-900">
       {/* <Header /> */}
-      <Hero />
+      <GeopoliticalEffectsGrid/>
+      <GeopoliticalEffectsAccordion/>
+      <GeopoliticalEffectsDashboard/>
+      {/* <Hero />
       <CounterSection/>
       <ServiceSection />
       <AboutSection/>
@@ -25,8 +31,8 @@ function Home() {
        <CaseSection/>
        <TestimonialSection/>
        <ContactArea/>
-       <PricingSection/>
-       {/* <FaqSection/> */}
+       <PricingSection/> */}
+      {/* <FaqSection/> */}
 
       {/* <Services />
       <Marquee />

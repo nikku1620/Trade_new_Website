@@ -1,11 +1,11 @@
 // components/ContactSection.jsx
 import { useEffect } from 'react';
-import GrowthSection from './GrowthSection';
 import FinanceServices from './FinanceServices';
 import AboutSectionThree from './AboutSectionThree ';
+import AlgoStrategies from './AlgoStrategies';
 
 
-const IntraDay = () => {
+const AITrading = () => {
   useEffect(() => {
     // Initialize Wow.js animations (you'll need to install wow.js)
     if (typeof window !== 'undefined') {
@@ -17,11 +17,11 @@ const IntraDay = () => {
   return (
     <div>
       <AboutSectionThree/>
-   <GrowthSection/>
+   <AlgoStrategies/>
       <FinanceServices/>
 
    </div>
   );
 };
 
-export default IntraDay;
+export default AITrading;
