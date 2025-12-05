@@ -19,10 +19,8 @@ function Home() {
   return (
     <div className="font-sans bg-white text-gray-900">
       {/* <Header /> */}
-      <GeopoliticalEffectsGrid/>
-      <GeopoliticalEffectsAccordion/>
-      <GeopoliticalEffectsDashboard/>
-      {/* <Hero />
+    
+      <Hero />
       <CounterSection/>
       <ServiceSection />
       <AboutSection/>
@@ -31,7 +29,7 @@ function Home() {
        <CaseSection/>
        <TestimonialSection/>
        <ContactArea/>
-       <PricingSection/> */}
+       <PricingSection/>
       {/* <FaqSection/> */}
 
       {/* <Services />

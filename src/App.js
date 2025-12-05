@@ -8,20 +8,22 @@ import Header from './Components/Home/Header';
 import ContactUs from './Components/ContactUs/ContactUs';
 import Footer from './Components/Home/Footer';
 import AITrading from './Components/AI Trading/AITrading';
+import GeopoliticalMain from './Components/GeoPoliticalEffect/GeopoliticalMain';
 
 function App() {
   return (
-     <Router>
+    <Router>
       <Header />
       <Routes>
         <Route path="/home" element={<Home />} />
         <Route path="/options" element={<Options />} />
-        
-           <Route path="/AITrading" element={<AITrading />} />
-           <Route path="/contactus" element={<ContactUs />} />
-        
-       </Routes>
-       <Footer/>
+
+        <Route path="/AITrading" element={<AITrading />} />
+        <Route path="/GeopoliticalMain" element={<GeopoliticalMain />} />
+        <Route path="/contactus" element={<ContactUs />} />
+
+      </Routes>
+      <Footer />
     </Router>
   );
 }

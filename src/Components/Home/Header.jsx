@@ -43,7 +43,7 @@ const Header = () => {
       submenu: [
         { title: 'AI Trading', href: '/AITrading' },
         { title: 'Geo-political Effect on Stock Market', href: '/GeopoliticalMain' },
-        { title: 'Technical Analysis', href: '/technical-analysis' },
+        { title: 'Technical Analysis', href: '/GeopoliticalMain' },
         { title: 'Options Trading', href: '/options' },
         { title: 'Indicator Creation', href: '/indicator-creation' },
         { title: 'Fundamental Analysis', href: '/fundamental-analysis' }

@@ -358,7 +358,7 @@ const GeopoliticalEffectsAccordion = () => {
             </div>
 
             {/* Summary Card */}
-            <div className="mt-8 bg-[#144443] rounded-2xl p-6 text-white">
+            <div className="mt-8 bg-gradient-to-r from-gray-900 to-black rounded-2xl p-6 text-white">
               <h3 className="text-xl font-bold mb-4 text-white">Strategic Insights</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
