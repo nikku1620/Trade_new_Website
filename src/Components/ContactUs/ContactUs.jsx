@@ -1,7 +1,6 @@
 // components/ContactSection.jsx
 import { useEffect } from 'react';
 import ContactSection from './ContactSection';
-import Footer from '../Home/Footer';
 import ProjectSectionOptimized from './ProjectSectionOptimized';
 
 const ContactUs = () => {

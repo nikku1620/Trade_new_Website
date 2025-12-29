@@ -280,9 +280,9 @@ const OptionsFoundation = () => {
               className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
             >
               {/* Section Header */}
-              <div className="bg-gradient-to-r from-blue-600 to-blue-800 p-6">
+              <div className="bg-[#144443] from-blue-600 to-blue-800 p-6">
                 <div className="flex items-center space-x-3">
-                  <div className="p-2 bg-white/20 rounded-lg">
+                  <div className="p-2 bg-white rounded-lg">
                     {section.icon}
                   </div>
                   <h2 className="text-2xl font-bold text-white">{section.title}</h2>
@@ -425,7 +425,7 @@ const OptionsFoundation = () => {
         </div>
 
         {/* Summary Card */}
-        <div className="mt-12 bg-gradient-to-r from-gray-900 to-black rounded-2xl shadow-xl p-8">
+        <div className="mt-12 bg-[#144443] rounded-2xl shadow-xl p-8">
           <div className="max-w-4xl mx-auto">
             <div className="flex flex-col md:flex-row items-center justify-between">
               <div className="md:w-2/3 mb-6 md:mb-0">

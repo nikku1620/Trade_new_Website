@@ -16,7 +16,6 @@ import {
   Layers,
   Rocket,
   Briefcase,
-  Code,
   Bot,
   ArrowRight,
   CheckCircle,
