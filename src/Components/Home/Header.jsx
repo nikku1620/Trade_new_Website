@@ -1,6 +1,5 @@
 // components/Header.jsx
 import { useState, useEffect, useRef } from 'react';
-import Home from '../Home/Home';
 import { Link } from 'react-router-dom';
 
 const Header = () => {
@@ -36,10 +35,10 @@ const Header = () => {
 
   // Navigation data
   const routes = [
-    { title: 'Home', href: '/Home' },
+    { title: 'Home', href: '/home' },
     {
       title: 'Advance Trading',
-      href: '/advance-trading',
+      href: '/#',
       submenu: [
         { title: 'AI Trading', href: '/AITrading' },
         { title: 'Geo-political Effect on Stock Market', href: '/GeopoliticalMain' },
@@ -49,7 +48,7 @@ const Header = () => {
         { title: 'Fundamental Analysis', href: '/FundamentalAnalysisMain' }
       ]
     },
-    { title: 'About Us', href: '/options' },
+    { title: 'About Us', href: '/Aboutusmain' },
     { title: 'Contact Us', href: '/Contactus' },
 
   ];
@@ -152,9 +151,9 @@ const Header = () => {
               {/* Logo */}
               <div className="logo-box">
                 <div className="logo w-[70px]">
-                  <a href="index.html">
+                  <Link to="/Home">
                     <img src="assets/images/logo/marketverse.png" alt="finclix" />
-                  </a>
+                  </Link>
                 </div>
               </div>
 
